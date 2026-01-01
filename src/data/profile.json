@@ -1,0 +1,30 @@
+{
+  "name": "Mohan Kumar J",
+  "role": "Programmer Analyst & Full Stack Developer",
+  "tagline": "Building scalable enterprise solutions with .NET, React, and Azure Intelligence.",
+  "social": {
+    "linkedin": "https://linkedin.com/in/mohan-kumar-sde",
+    "github": "https://github.com/syntaxengineer",
+    "email": "mohanprojectid@gmail.com",
+    "resume": "https://drive.google.com/..."
+  },
+  "education": [
+    {
+      "degree": "M.Tech in AI & ML",
+      "school": "BITS Pilani (Work Integrated Learning)",
+      "year": "2025 - Present",
+      "desc": "Specializing in Deep Learning and Intelligent Systems."
+    },
+    {
+      "degree": "B.E. Mechatronics",
+      "school": "SNS College of Technology",
+      "year": "2019 - 2022",
+      "desc": "CGPA: 8.6"
+    }
+  ],
+  "certifications": [
+    { "name": "Azure Developer Associate (AZ-204)", "issuer": "Microsoft" },
+    { "name": "Azure Fundamentals (AZ-900)", "issuer": "Microsoft" },
+    { "name": "AWS Certified Cloud Practitioner", "issuer": "Amazon Web Services" }
+  ]
+}

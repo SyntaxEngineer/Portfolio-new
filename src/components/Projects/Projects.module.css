@@ -1,0 +1,53 @@
+.container {
+    padding: 100px 0;
+    max-width: 1200px;
+    /* Limits width on ultra-wide screens */
+    margin: 0 auto;
+    /* Centers the section */
+    width: 90%;
+    /* Adds default padding on mobile */
+}
+
+.title {
+    color: var(--text-main);
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    text-align: center;
+    /* Center the title for better balance with carousel */
+}
+
+/* --- SWIPER CUSTOMIZATION --- */
+
+.swiperContainer {
+    padding-bottom: 50px !important;
+    /* Makes room for the pagination dots below cards */
+}
+
+.slide {
+    height: auto;
+    /* Ensures slides stretch to equal height */
+    display: flex;
+    /* Required for the card to fill height */
+}
+
+/* Customizing the Pagination Dots (The little circles at bottom) */
+/* Targeted using global class selectors provided by Swiper */
+:global(.swiper-pagination-bullet) {
+    background: var(--text-secondary);
+    opacity: 0.5;
+}
+
+:global(.swiper-pagination-bullet-active) {
+    background: var(--text-highlight);
+    /* Uses your teal/highlight color */
+    opacity: 1;
+}
+
+/* Customizing the Navigation Arrows (Left/Right) */
+:global(.swiper-button-next),
+:global(.swiper-button-prev) {
+    color: var(--text-highlight);
+    transform: scale(0.7);
+    /* Makes arrows slightly smaller/sleeker */
+}

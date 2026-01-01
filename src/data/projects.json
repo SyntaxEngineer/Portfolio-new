@@ -1,0 +1,18 @@
+[
+  {
+    "title": "LogiFlow AI",
+    "category": "Cloud & Serverless",
+    "image": "/images/projects/logiflow.png",
+    "tech": ["Azure Functions", "Service Bus", "Cognitive Services", "React"],
+    "description": "A serverless event-driven logistics platform. Uses Azure AI to perform real-time sentiment analysis on driver logs and flags safety risks automatically.",
+    "links": { "demo": "#", "github": "#" }
+  },
+  {
+    "title": "MarketMind Wealth Manager",
+    "category": "FinTech & AI",
+    "image": "/images/projects/marketmind.png",
+    "tech": [".NET 8", "Python (XGBoost)", "React", "SQL"],
+    "description": "A hybrid wealth management system featuring a Python AI microservice for real-time stock prediction and anomaly detection in expenses.",
+    "links": { "demo": "#", "github": "#" }
+  }
+]

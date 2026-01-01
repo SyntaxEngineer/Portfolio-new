@@ -1,0 +1,73 @@
+.container {
+    padding: 100px 0;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    /* Education gets more space than certs */
+    gap: 50px;
+}
+
+.column h3 {
+    font-size: 20px;
+    color: var(--text-highlight);
+    margin-bottom: 20px;
+    font-family: var(--font-mono);
+}
+
+.item {
+    margin-bottom: 30px;
+    padding-left: 20px;
+    border-left: 2px solid var(--bg-tertiary);
+}
+
+.degree {
+    color: var(--text-main);
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.school {
+    color: var(--text-secondary);
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.year {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.desc {
+    color: var(--text-secondary);
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* Certifications */
+.certList li {
+    color: var(--text-secondary);
+    font-size: 16px;
+    margin-bottom: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.certList span {
+    color: var(--text-highlight);
+}
+
+.issuer {
+    color: var(--text-secondary);
+    opacity: 0.7;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}

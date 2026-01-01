@@ -1,0 +1,153 @@
+/* REMOVED the broken @import line */
+
+.container {
+    display: flex;
+    flex-direction: column;
+    /* Using your theme variable for background */
+    background-color: var(--bg-secondary);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px -15px rgba(2, 12, 27, 0.7);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+    /* Subtle border using your highlight color */
+    border: 1px solid transparent;
+}
+
+.container:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 20px 30px -10px rgba(2, 12, 27, 0.8);
+    border-color: var(--text-highlight);
+    /* TEAL BORDER ON HOVER */
+}
+
+/* --- Image Section --- */
+.imageContainer {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    background-color: var(--bg-tertiary);
+}
+
+.image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.container:hover .image {
+    transform: scale(1.05);
+}
+
+/* --- Content Section --- */
+.cardContent {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--text-main);
+    /* Corrected variable */
+}
+
+.description {
+    font-size: 16px;
+    color: var(--text-secondary);
+    /* Corrected variable */
+    margin-bottom: 20px;
+    line-height: 1.5;
+    flex-grow: 1;
+}
+
+/* --- Tech Pills --- */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+.skill {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    background: rgba(100, 255, 218, 0.05);
+    color: var(--text-secondary);
+    /* Corrected variable */
+
+    border: 1px solid rgba(100, 255, 218, 0.1);
+    padding: 5px 12px;
+    font-size: 13px;
+    font-family: var(--font-mono);
+    /* Corrected font */
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.skill:hover {
+    background: rgba(100, 255, 218, 0.15);
+    color: var(--text-highlight);
+    /* Corrected variable */
+    border-color: var(--text-highlight);
+    transform: translateY(-2px);
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+/* --- Links --- */
+.links {
+    display: flex;
+    gap: 15px;
+    border-top: 1px solid var(--bg-tertiary);
+    padding-top: 15px;
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-family: var(--font-mono);
+}
+
+.link:hover {
+    color: var(--text-highlight);
+}
+
+/* ... existing .skill style ... */
+
+/* OLD .icon class - you can keep it or replace it */
+.icon {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+/* NEW CLASS for the PNG images */
+.skillIconImg {
+    width: 16px;
+    /* Fixed small size for pills */
+    height: 16px;
+    object-fit: contain;
+    display: block;
+    /* Prevents weird spacing */
+}
+
+/* ... existing .links style ... */
