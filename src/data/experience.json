@@ -6,11 +6,12 @@
     "location": "Coimbatore, India",
     "logo": "/images/logos/cts.png",
     "highlights": [
-      "Revamped a customer-facing React.js interface, boosting user engagement by 15% and cutting load times by 25% through refined component rendering.",
-      "Engineered scalable RESTful APIs using ASP.NET Web API, ensuring seamless data integration for high-volume enterprise operations.",
-      "Optimized SQL Server and Oracle database performance, reducing query response times by 20% via tailored indexing and query tuning.",
-      "Led production deployments and validation in staging environments, minimizing downtime through automated regression testing.",
-      "Managed client expectations by maintaining detailed project trackers and authored technical documentation to accelerate new developer onboarding."
+      "Revamped a customer-facing <b style='color: #64ffda'>React.js</b> interface, boosting user engagement by <b style='color: #64ffda'>15%</b> and cutting load times by <b style='color: #64ffda'>25%</b> through refined component rendering.",
+      "Engineered scalable RESTful APIs using <b style='color: #64ffda'>ASP.NET Web API</b>, ensuring seamless data integration for high-volume enterprise operations.",
+      "Streamlined legacy <b style='color: #64ffda'>ASP.NET Web Forms</b> applications by minimizing <b style='color: #64ffda'>ViewState</b> payload and refining server-side event handling to improve page performance.",
+      "Optimized <b style='color: #64ffda'>SQL Server</b> and <b style='color: #64ffda'>Oracle</b> database performance, reducing query response times by <b style='color: #64ffda'>20%</b> via tailored indexing and query tuning.",
+      "Led production deployments and validation in staging environments, minimizing downtime through <b style='color: #64ffda'>automated regression testing</b>.",
+      "Managed client expectations by maintaining detailed project trackers and authored <b style='color: #64ffda'>technical documentation</b> to accelerate new developer onboarding."
     ]
   }
 ]

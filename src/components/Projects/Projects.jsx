@@ -64,7 +64,7 @@ import React from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
 // 2. Import Swiper modules
 import { Pagination, Navigation, Autoplay } from 'swiper/modules';
-
+import {RevealOnScroll} from '../RevealOnScroll';
 // 3. Import Swiper styles (Required)
 import 'swiper/css';
 import 'swiper/css/pagination';
@@ -77,7 +77,9 @@ import { ProjectCard } from './ProjectCard';
 const Projects = () => {
   return (
     <section className={styles.container} id="projects">
+      <revealOnScroll>
       <h2 className={styles.title}>Projects</h2>
+      </revealOnScroll>
       
       {/* Swiper Component */}
       <Swiper
@@ -115,6 +117,7 @@ const Projects = () => {
           </SwiperSlide>
         ))}
       </Swiper>
+      
     </section>
   );
 };

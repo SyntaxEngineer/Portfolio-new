@@ -4,7 +4,6 @@
     align-items: center;
     padding: 0;
     overflow-x: hidden;
-    /* Prevents scrollbar if animation moves outside */
 }
 
 .container {
@@ -13,17 +12,13 @@
     justify-content: space-between;
     width: 100%;
     gap: 10px;
-    /* Reduced gap to save horizontal space */
 }
 
-/* --- TEXT SECTION (Updated) --- */
+/* --- TEXT SECTION --- */
 .textSection {
     flex: 1.8;
-    /* Give text nearly 2x the space of the image */
     min-width: 0;
-    /* Allows text to wrap naturally without forcing container wide */
     z-index: 2;
-    /* Keeps text above image if they overlap slightly */
 }
 
 .greeting {
@@ -33,15 +28,29 @@
     font-size: 18px;
 }
 
+/* GRADIENT TEXT NAME */
 .name {
-    /* Adjusted font size slightly to fit 2-column layout */
     font-size: clamp(40px, 7vw, 70px);
     font-weight: 700;
-    color: var(--text-main);
     margin: 0;
     line-height: 1.1;
     white-space: nowrap;
-    /* Forces "Mohan Kumar J." to stay on one line */
+
+    /* The Gradient Effect */
+    background: linear-gradient(90deg,
+            var(--text-main) 0%,
+            var(--text-highlight) 50%,
+            var(--text-main) 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 4s linear infinite;
+}
+
+@keyframes shine {
+    to {
+        background-position: 200% center;
+    }
 }
 
 .role {
@@ -51,8 +60,10 @@
     margin: 0;
     line-height: 1.1;
     margin-bottom: 20px;
-    max-width: 90%;
-    /* Prevents it from hitting the image too hard */
+    max-width: 100%;
+}
+.typingText{
+    color: var(--text-highlight);
 }
 
 .desc {
@@ -62,159 +73,98 @@
     margin-bottom: 50px;
 }
 
-/* Buttons */
+.btnGroup {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* PRIMARY BUTTON (FILLED) */
 .ctaBtn {
-    color: var(--text-highlight);
-    background: transparent;
+    color: var(--bg-navy);
+    /* Dark text */
+    /* background: var(--text-highlight); */
+    /* Filled Color */
     border: 1px solid var(--text-highlight);
     border-radius: 4px;
-    padding: 1.25rem 1.75rem;
+    padding: 1rem 1.75rem;
     font-size: 14px;
     font-family: var(--font-mono);
-    margin-right: 20px;
-    transition: var(--transition);
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* PRIMARY BUTTON (FILLED) */
+.ctaBtn {
+    color: #0a192f;
+    /* dark text for contrast */
+    background: var(--text-highlight);
+    border: none;
+    border-radius: 4px;
+    padding: 1rem 1.75rem;
+    font-size: 14px;
+    font-family: var(--font-mono);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
 }
 
 .ctaBtn:hover {
-    background: rgba(100, 255, 218, 0.1);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(100, 255, 218, 0.3);
 }
 
+/* SECONDARY BUTTON (OUTLINED, DIFFERENT STYLE) */
 .secondaryBtn {
-    color: var(--text-main);
+    color: var(--text-highlight);
+    background: transparent;
+    border: 1px solid var(--text-highlight);
+    border-radius: 50px;
+    /* pill shape for distinction */
+    padding: 0.75rem 1.5rem;
     font-size: 14px;
     font-family: var(--font-mono);
-    text-decoration: underline;
-    transition: var(--transition);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
 }
 
 .secondaryBtn:hover {
-    color: var(--text-highlight);
+    background: rgba(100, 255, 218, 0.15);
+    transform: scale(1.05);
+    /* subtle zoom instead of lift */
 }
 
-
-/* --- IMAGE SECTION (Updated) --- */
-.imageSection {
-    flex: 1;
-    /* Takes up less space */
-    display: flex;
-    justify-content: center;
-    /* Centers image in its column */
-    align-items: center;
-    animation: float 6s ease-in-out infinite;
-}
-
-.imgWrapper {
-    width: 280px;
-    /* Reduced slightly from 320px to save space */
-    height: 280px;
-    border-radius: 50%;
-    overflow: hidden;
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
-    background-color: var(--bg-tertiary);
-}
-
-.profileImg {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-@keyframes float {
-    0% {
-        transform: translateY(0px);
-    }
-
-    50% {
-        transform: translateY(-15px);
-    }
-
-    100% {
-        transform: translateY(0px);
-    }
-}
-
-/* --- Responsive Design (Mobile) --- */
-@media (max-width: 900px) {
-    .container {
-        flex-direction: column;
-        text-align: center;
-        justify-content: center;
-        padding-top: 100px;
-    }
-
-    .textSection {
-        flex: auto;
-        width: 100%;
-        align-items: center;
-        order: 2;
-    }
-
-    .name {
-        white-space: normal;
-        /* Allow wrapping on mobile */
-        font-size: 40px;
-    }
-
-    .role {
-        max-width: 100%;
-    }
-
-    .desc {
-        margin: 0 auto 30px auto;
-    }
-
-    .imageSection {
-        width: 100%;
-        margin-bottom: 30px;
-        order: 1;
-        animation: none;
-    }
-
-    .imgWrapper {
-        width: 220px;
-        height: 220px;
-    }
-}
-
-/* ... keep your existing Text Section styles above ... */
-
-/* --- NEW STYLISH IMAGE SECTION --- */
+/* --- IMAGE SECTION --- */
 .imageSection {
     flex: 1;
     display: flex;
     justify-content: center;
     align-items: center;
-    /* Keep the floating animation, it's nice */
     animation: float 6s ease-in-out infinite;
 }
 
 .imgWrapper {
     position: relative;
-    /* Needed to anchor the glowing background */
     width: 280px;
     height: 280px;
     z-index: 1;
-    /* Ensures image sits on top of the glow */
 }
 
-/* The Stylish "Tech Halo" Glow behind the image */
+/* Halo Glow */
 .imgWrapper::after {
     content: '';
     position: absolute;
-    /* Make it slightly larger than the image container */
     top: -10px;
     left: -10px;
     right: -10px;
     bottom: -10px;
     border-radius: 50%;
-    /* Use your theme's highlight color (teal) */
     background: var(--text-highlight);
     z-index: -1;
-    /* Put it behind the image */
     opacity: 0.2;
-    /* Start subtle */
     filter: blur(20px);
-    /* Creates the soft glow effect */
     transition: all 0.4s ease-in-out;
 }
 
@@ -223,34 +173,22 @@
     height: 100%;
     object-fit: cover;
     border-radius: 50%;
-    /* Ensures the image itself is round */
-    /* Adds a clean border to separate image from the glow */
     border: 3px solid var(--bg-primary);
-    /* STYLISH EFFECT: Start in Grayscale */
     filter: grayscale(100%) contrast(1.1);
     transition: all 0.4s ease-in-out;
 }
 
-/* --- Hover Effects for Interactivity --- */
-
-/* 1. Bring back color on hover */
 .imgWrapper:hover .profileImg {
     filter: grayscale(0%);
     transform: scale(1.02);
-    /* Subtle zoom */
 }
 
-/* 2. Intensify the glow on hover */
 .imgWrapper:hover::after {
     opacity: 0.5;
-    /* Make glow brighter */
     filter: blur(25px);
-    /* Spread glow further */
-    background: var(--text-highlight);
 }
 
 
-/* Keep the animation */
 @keyframes float {
     0% {
         transform: translateY(0px);
@@ -265,11 +203,35 @@
     }
 }
 
-/* --- Responsive Design (Mobile) --- */
-/* ... keep your existing mobile styles below ... */
+/* --- RESPONSIVE --- */
 @media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 100px;
+    }
 
-    /* ... same as before ... */
+    .textSection {
+        order: 2;
+        width: 100%;
+    }
+
+    .imageSection {
+        order: 1;
+        width: 100%;
+        margin-bottom: 30px;
+        animation: none;
+    }
+
+    .btnGroup {
+        justify-content: center;
+    }
+
+    .name {
+        white-space: normal;
+        font-size: 40px;
+    }
+
     .imgWrapper {
         width: 220px;
         height: 220px;

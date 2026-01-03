@@ -1,0 +1,69 @@
+.container {
+    padding: 100px 0;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 17px;
+    /* Slightly smaller for better readability */
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.textColumn p {
+    margin-bottom: 15px;
+}
+
+/* Highlight styles */
+.textColumn span,
+.highlight {
+    color: var(--text-highlight);
+    font-weight: 500;
+}
+
+/* --- THE NEW TECH LIST STYLE --- */
+.techIntro {
+    margin-top: 20px;
+    font-family: var(--font-mono);
+    font-size: 14px;
+    color: var(--text-main);
+}
+
+.techList {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(140px, 200px));
+    /* 2 neat columns */
+    gap: 10px;
+    padding: 0;
+    margin: 20px 0 0 0;
+    overflow: hidden;
+    list-style: none;
+}
+
+.techList li {
+    position: relative;
+    padding-left: 20px;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+/* Custom Bullet Point (Arrow) */
+.techList li::before {
+    content: "▹";
+    position: absolute;
+    left: 0;
+    color: var(--text-highlight);
+    line-height: 12px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 80px 20px;
+    }
+}

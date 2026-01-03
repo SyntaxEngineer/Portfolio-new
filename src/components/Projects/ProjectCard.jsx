@@ -1,12 +1,14 @@
 import React from 'react';
 import styles from './ProjectCard.module.css';
 import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
+import { RevealOnScroll } from '../RevealOnScroll';
 
 export const ProjectCard = ({ project }) => {
   const { title, description, tech, image, links } = project;
 
   return (
     <div className={styles.container}>
+      <RevealOnScroll>
       {/* Image Section */}
       <div className={styles.imageContainer}>
          <img src={image} alt={`Screenshot of ${title}`} className={styles.image} />
@@ -39,6 +41,7 @@ export const ProjectCard = ({ project }) => {
             )}
         </div>
       </div>
+      </RevealOnScroll>
     </div>
   );
 };

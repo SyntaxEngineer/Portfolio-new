@@ -1,0 +1,38 @@
+{
+  "degrees": [
+    {
+      "degree": "M.Tech in AI & ML",
+      "institution": "BITS Pilani (Work Integrated Learning)",
+      "duration": "2025 - Present",
+      "desc": "Specializing in Deep Learning and Intelligent Systems.",
+      "logo": "/New folder/bits.png"
+    },
+    {
+      "degree": "B.E. Mechatronics",
+      "institution": "SNS College of Technology",
+      "duration": "2019 - 2022",
+      "desc": "CGPA: 8.6",
+      "logo": "/New folder/snspng.png"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Azure Developer Associate (AZ-204)",
+      "issuer": "Microsoft",
+      "date": "Issued 2024",
+      "logo": "/New folder/azd.png"
+    },
+    {
+      "title": "Azure Fundamentals (AZ-900)",
+      "issuer": "Microsoft",
+      "date": "Issued 2023",
+      "logo": "/New folder/az.png"
+    },
+    {
+      "title": "AWS Certified Cloud Practitioner",
+      "issuer": "Amazon Web Services",
+      "date": "Issued 2023",
+      "logo": "/New folder/aws.png"
+    }
+  ]
+}
